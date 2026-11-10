@@ -1,6 +1,6 @@
 // userService
 import { requestApi } from '@/common/lib/axios';
-import { LoginRequest } from '@/service/userService.type';
+import type { LoginRequest } from '@/service/userService.type';
 
 // 로그인 API 요청
 export const fetchPostLogin = async (data: LoginRequest) => {

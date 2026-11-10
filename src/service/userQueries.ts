@@ -3,7 +3,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
 import { fetchGetUserProfile, fetchPostLogin } from '@/service/userService';
-import { LoginRequest } from '@/service/userService.type';
+import type { LoginRequest } from '@/service/userService.type';
 
 // useQuery key 정리
 // queryKey - 캐시를 관리하는 key로 배열로 정의

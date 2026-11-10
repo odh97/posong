@@ -3,7 +3,7 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import React, { useMemo } from 'react';
 
-import { ChildrenType } from '@/common/types/common';
+import type { ChildrenType } from '@/common/types/common';
 
 export const QueryProvider = ({ children }: { children: ChildrenType }) => {
   const queryClient = useMemo(
