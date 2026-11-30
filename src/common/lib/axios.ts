@@ -6,7 +6,6 @@ export const requestApi = axios.create({
   baseURL: process.env.NEXT_PUBLIC_API_URL,
   headers: {
     'Content-Type': 'application/json;charset=utf-8;',
-    'Access-Control-Allow-Origin': '*',
   },
   withCredentials: true,
   timeout: 20000,
@@ -29,7 +28,13 @@ requestApi.interceptors.response.use(
   (response) => response,
   (error) => {
     if (error.response) {
-      Logger.log('axios error', error);
+      // 에러 객체 전체에는 요청 본문(비밀번호 등)·헤더(토큰)가 들어 있으므로 필요한 값만 골라서 기록한다
+      Logger.log('axios error', {
+        method: error.config?.method,
+        url: error.config?.url,
+        status: error.response.status,
+        code: error.code,
+      });
     }
 
     // 401 Unauthorized , 403 Forbidden 등 인증 관련 오류 처리

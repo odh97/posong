@@ -43,9 +43,10 @@ import type { LoginRequest } from '@/service/userService.type';
 //   });
 // };
 
-export const usePostLogin = (data: LoginRequest) => {
+// 사용: const { mutate } = usePostLogin(); mutate({ ...loginForm }); (값은 요청 시점에 전달)
+export const usePostLogin = () => {
   return useMutation({
-    mutationFn: () => fetchPostLogin(data),
+    mutationFn: (data: LoginRequest) => fetchPostLogin(data),
   });
 };
 
