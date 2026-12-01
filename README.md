@@ -1,3 +1,19 @@
+# next-starter
+
+Next.js 16 기반 개인 프로젝트 스타터입니다.
+
+- Next.js 16.2 (App Router, React Compiler), React 19, TypeScript
+- Tailwind CSS v4, shadcn/ui
+- TanStack Query, zustand(immer), axios
+- ESLint, Prettier, husky, lint-staged, commitlint
+
+## 시작하기
+
+1. 이 저장소를 템플릿으로 새 저장소를 만든다.
+2. `package.json`의 `name`을 새 프로젝트 이름으로 바꾼다.
+3. `pnpm install` 후 `pnpm dev`로 실행한다.
+4. 아래 `프로젝트 시작 시 작업 필요` 항목을 프로젝트에 맞게 처리한다.
+
 ## ✅ 프로젝트 시작 시 작업 필요
 
 ### 에러 처리 (`src/common/lib/axios.ts`)
