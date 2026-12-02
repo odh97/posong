@@ -1,5 +1,5 @@
-import React from 'react';
+import { LoginPage } from '@/views/login/LoginPage';
 
-export default function Login() {
-  return <div>Login</div>;
+export default function Page() {
+  return <LoginPage />;
 }
